@@ -105,20 +105,15 @@ class Forhad:
 
 > **Responsible use only:** authorized labs, self-owned systems, defensive learning, and educational environments.
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="36"> GitHub Pulse
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="36"> GitHub Stats
 
 <div align="center">
 
-<img height="190" src="https://github-readme-stats.vercel.app/api?username=Forhadj&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&title_color=A78BFA&text_color=E6EDF3&icon_color=F7931E&ring_color=60A5FA" />
-<img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Forhadj&layout=compact&theme=transparent&hide_border=true&title_color=A78BFA&text_color=E6EDF3" />
-
-</div>
-
-<div align="center">
-
-<img width="94%" src="https://github-readme-streak-stats.herokuapp.com/?user=Forhadj&theme=transparent&hide_border=true&ring=A78BFA&fire=F7931E&currStreakLabel=60A5FA&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E" />
-
-<img width="94%" src="https://github-readme-activity-graph.vercel.app/graph?username=Forhadj&theme=react-dark&hide_border=true&area=true&custom_title=Code%20in%20Motion&color=A78BFA&line=F7931E&point=60A5FA&area_color=7C3AED" />
+<a href="https://github.com/Forhadj">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Forhadj&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&cache_seconds=86400&title_color=F7931E&text_color=E6EDF3&icon_color=F7931E" alt="Forhad's GitHub stats" />
+</a><a href="https://github.com/Forhadj?tab=repositories">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Forhadj&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&cache_seconds=86400&title_color=F7931E&text_color=E6EDF3" alt="Most used languages" />
+</a>
 
 </div>
 
