@@ -46,13 +46,16 @@ Currently   Learning, building, and improving every day
 
 ## Featured Projects
 
-| Project | What it does |
-|:--|:--|
-| [FORHAD PRO](https://github.com/Forhadj/FORHAD_PRO) | An all-in-one toolbox for Termux users |
-| [FORHAD ENCODER](https://github.com/Forhadj/FORHAD_ENCODER) | Python-based encryption and file protection utility |
-| [Forhad-Seeker](https://github.com/Forhadj/Forhad-Seeker) | Telegram-integrated live location-sharing workflow |
-| [DorkBuster](https://github.com/Forhadj/forhad-dorkbuster) | Google dork scanner for OSINT and reconnaissance learning |
-| [Forhad Bot](https://github.com/Forhadj/forhad992_bot) | Telegram automation and file-sending bot |
+| Project | Description | Stack |
+|:--|:--|:--|
+| [Forhad Portfolio](https://github.com/Forhadj/forhad-portfolio) | Personal portfolio website built to present skills and work | `HTML` `CSS` `JavaScript` |
+| [NU Admission Result 2026](https://github.com/Forhadj/NU-Admission-Result-2026) | Admission result information and lookup website | `HTML` `JavaScript` |
+| [BD Assignment Cover](https://github.com/Forhadj/bd-assignment-cover.github.io) | Online assignment cover page generator for Bangladeshi students | `HTML` `CSS` |
+| [FORHAD ENCODER](https://github.com/Forhadj/FORHAD_ENCODER) | Python utility for file encryption and data protection | `Python` |
+| [Termux Setup](https://github.com/Forhadj/Termux_Setup) | Automated setup scripts for configuring a Termux environment | `Python` `Bash` |
+| [ObscuraHTML](https://github.com/Forhadj/ObscuraHTML) | HTML obfuscation and text transformation utility | `Python` |
+| [Termux Web](https://github.com/Forhadj/Termux_wab) | Web interface project for exploring Termux workflows | `HTML` `JavaScript` |
+| [OSINT](https://github.com/Forhadj/OSINT) | OSINT learning and information-gathering resources | `Python` |
 
 ## GitHub Activity
 
