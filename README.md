@@ -1,101 +1,117 @@
+<!-- PREMIUM PROFILE README -->
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:F7931E&height=220&section=header&text=Forhad&fontSize=72&fontColor=F7931E&animation=fadeIn&fontAlignY=38&desc=Python%20Developer%20%7C%20Cybersecurity%20Enthusiast%20%7C%20Automation%20Builder&descSize=18&descAlignY=58&descAlign=50" />
-
-  <a href="https://github.com/Forhadj">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=F7931E&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Forhad+%F0%9F%91%8B;Python+Developer+%26+Termux+Power+User;Building+Bots%2C+Tools%2C+and+Automations;Learn.+Build.+Improve.+Repeat." alt="Typing SVG" />
-  </a>
-
-  <br/><br/>
-
-  <a href="https://github.com/Forhadj"><img src="https://img.shields.io/github/followers/Forhadj?label=Followers&style=for-the-badge&logo=github&color=F7931E&labelColor=111827" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Forhadj&style=for-the-badge&color=F7931E&label=PROFILE+VIEWS" />
-  <img src="https://img.shields.io/badge/From-Bangladesh-2CA5E0?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=111827" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=220&section=header&text=FORHAD&fontSize=82&fontColor=FFFFFF&animation=fadeIn&color=gradient&customColorList=12,20,30" />
 </div>
 
-## About Me
+<div align="center">
+
+[![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=Python+Developer;Termux+%26+Linux+Enthusiast;Cybersecurity+%26+OSINT+Explorer;Telegram+Bot+%26+Automation+Builder)](https://github.com/Forhadj)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Forhadj-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Forhadj)
+[![Telegram](https://img.shields.io/badge/Telegram-@f__forhad-2AABEE?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/f_forhad)
+[![Followers](https://img.shields.io/github/followers/Forhadj?style=for-the-badge&label=FOLLOWERS&color=238636&labelColor=0D1117&logo=github)](https://github.com/Forhadj)
+
+</div>
+
+<table>
+<tr>
+<td width="58%" valign="top">
+
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="26"> About Me
+
+I am **Forhad**, a Python developer who enjoys building practical tools and turning automation ideas into real projects.
 
 ```python
-forhad = {
+profile = {
+    "name": "Forhad",
     "role": "Python Developer",
-    "focus": ["Automation", "Cybersecurity", "OSINT", "Telegram Bots"],
-    "environment": ["Termux", "Linux", "Android"],
-    "languages": ["Python", "Bash", "JavaScript", "HTML", "CSS"],
-    "mindset": "Learn. Build. Improve. Repeat.",
+    "platform": "Termux • Linux • Android",
+    "focus": ["Automation", "Cybersecurity", "OSINT", "Bots"],
+    "motto": "Build. Learn. Improve. Repeat.",
 }
 ```
 
-I build practical tools that make automation and Linux on Android simpler. I enjoy turning ideas into useful scripts, bots, and small applications, while continuously learning new technologies and cybersecurity concepts.
+</td>
+<td width="42%" valign="top">
 
-## Tech Stack
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Toolbox.png" width="26"> Current Focus
+
+- Python scripting & automation
+- Telegram bot development
+- Termux and Linux workflows
+- Cybersecurity learning
+- OSINT and reconnaissance tools
+- Open-source project building
+
+</td>
+</tr>
+</table>
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="28"> Technology
 
 <div align="center">
 
-**Languages**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=181717)
+![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=202020)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
-
-**Tools & Platforms**
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=202020)
-![Termux](https://img.shields.io/badge/Termux-111827?style=for-the-badge&logo=gnometerminal&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=181717)
+![Termux](https://img.shields.io/badge/Termux-000000?style=flat-square&logo=gnometerminal&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)
 
 </div>
 
-## Featured Projects
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20Places/Rocket.png" width="28"> Featured Work
 
-| Project | Description |
-|---|---|
-| [**FORHAD PRO**](https://github.com/Forhadj/FORHAD_PRO) | An all-in-one toolbox for Termux users |
-| [**FORHAD ENCODER**](https://github.com/Forhadj/FORHAD_ENCODER) | Python-based encryption and file protection utility |
-| [**Forhad-Seeker**](https://github.com/Forhadj/Forhad-Seeker) | Live location-sharing workflow with Telegram integration |
-| [**DorkBuster**](https://github.com/Forhadj/forhad-dorkbuster) | Google dork scanner for OSINT and reconnaissance learning |
-| [**Forhad Bot**](https://github.com/Forhadj/forhad992_bot) | Telegram automation and file-sending bot |
+<table>
+<tr>
+<td align="center" width="20%"><b>FORHAD PRO</b></td>
+<td width="80%">All-in-one toolbox for Termux users — <a href="https://github.com/Forhadj/FORHAD_PRO">Explore Project ↗</a></td>
+</tr>
+<tr>
+<td align="center"><b>FORHAD ENCODER</b></td>
+<td>Python encryption and file protection utility — <a href="https://github.com/Forhadj/FORHAD_ENCODER">Explore Project ↗</a></td>
+</tr>
+<tr>
+<td align="center"><b>Forhad-Seeker</b></td>
+<td>Telegram-integrated live location workflow — <a href="https://github.com/Forhadj/Forhad-Seeker">Explore Project ↗</a></td>
+</tr>
+<tr>
+<td align="center"><b>DorkBuster</b></td>
+<td>Google dork scanner for OSINT and recon learning — <a href="https://github.com/Forhadj/forhad-dorkbuster">Explore Project ↗</a></td>
+</tr>
+<tr>
+<td align="center"><b>Forhad Bot</b></td>
+<td>Telegram automation and file-sending bot — <a href="https://github.com/Forhadj/forhad992_bot">Explore Project ↗</a></td>
+</tr>
+</table>
 
-## What I'm Working On
-
-- Expanding my Python automation toolkit
-- Building practical Telegram bots
-- Exploring cybersecurity and OSINT responsibly
-- Creating a stronger Linux and Termux workflow
-
-## GitHub Analytics
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="28"> GitHub Insights
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Forhadj&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github&bg_color=0d1117&title_color=F7931E&icon_color=F7931E&text_color=ffffff" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Forhadj&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=F7931E&text_color=ffffff" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Forhadj&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&title_color=58A6FF&text_color=C9D1D9&icon_color=F7931E&ring_color=58A6FF" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Forhadj&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Forhadj&theme=tokyonight&hide_border=true&background=0d1117&ring=F7931E&fire=F7931E&currStreakLabel=F7931E&sideNums=ffffff&sideLabels=ffffff&dates=ffffff" />
+  <img width="92%" src="https://github-readme-streak-stats.herokuapp.com/?user=Forhadj&theme=transparent&hide_border=true&ring=58A6FF&fire=F7931E&currStreakLabel=58A6FF&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Forhadj&theme=react-dark&hide_border=true&color=F7931E&line=F7931E&point=FFFFFF&area=true&area_color=F7931E" />
+  <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=Forhadj&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Activity" />
 </div>
 
-## Connect
+<br>
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Forhadj-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Forhadj)
-[![Telegram](https://img.shields.io/badge/Telegram-%40f__forhad-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/f_forhad)
+> **“Build something that makes life easier.”**
 
-</div>
-
-<div align="center">
-
-### Build. Learn. Stay Curious.
-
-> _The best way to predict the future is to create it._
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F7931E,100:111827&height=120&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=80&section=footer&color=gradient&customColorList=12,20,30&text=Learn%20%E2%80%A2%20Build%20%E2%80%A2%20Improve&fontSize=24&fontColor=FFFFFF&animation=twinkling" />
 
 </div>
